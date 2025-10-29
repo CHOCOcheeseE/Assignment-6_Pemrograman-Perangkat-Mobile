@@ -18,16 +18,6 @@ import { RootTabParamList } from '../navigation/TabNavigator'; // Pastikan file 
 import { getFilms, Film } from '../api/data';
 import MovieCard from '../components/MovieCard';
 
-/**
- * -----------------------------------------------------------------
- * INI ADALAH PERBAIKANNYA
- * -----------------------------------------------------------------
- * Tipe Props untuk layar yang ada di dalam Stack, 
- * yang mana Stack itu sendiri ada di dalam Tab.
- *
- * Primary: NativeStackScreenProps (Layar ini adalah 'MovieList' di dalam Stack)
- * Parent:  BottomTabScreenProps (Stack ini ada di dalam tab 'Movies')
- */
 type Props = CompositeScreenProps<
   NativeStackScreenProps<RootStackParamList, 'MovieList'>,
   BottomTabScreenProps<RootTabParamList, 'Movies'>
